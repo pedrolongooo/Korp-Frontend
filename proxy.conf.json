@@ -1,0 +1,20 @@
+{
+  "/inventory": {
+    "target": "http://localhost:5080",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug"
+  },
+  "/billing": {
+    "target": "http://localhost:5080",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug"
+  },
+  "/nf": {
+    "target": "http://localhost:5080",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug"
+  }
+}

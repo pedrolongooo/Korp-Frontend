@@ -1,1 +1,67 @@
-/* You can add global styles to this file, and also import other style files */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+}
+
+.container {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+input[type='text'],
+input[type='number'] {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+button[type='submit'] {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button[type='submit']:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+/* Estilos de Feedback (para aparecer a mensagem de sucesso/erro) */
+.success {
+  color: green;
+  background-color: #e9fbe9;
+  border: 1px solid green;
+  padding: 10px;
+  margin-top: 15px;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.error {
+  color: red;
+  background-color: #fbe9e9;
+  border: 1px solid red;
+  padding: 10px;
+  margin-top: 15px;
+  font-weight: bold;
+  border-radius: 4px;
+}
